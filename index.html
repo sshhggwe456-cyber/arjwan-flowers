@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>أرجوان للورد</title>
+<meta name="claude:search" content="موقع محل ورد أرجوان في الوجه بطابع مجلة نباتية ناعمة بالأبيض والوردي. يبدأ بصورة المحل وعبارة لا يعشق الورد إلا من يشبهه، ثم باقات المحل، ثم قسم لكل زهرة من باقات المحل فيه صورتها واسمها العلمي وموطنها وما يميزها ومعلومة نباتية ودلالتها، وبطاقات لباقات المحل بأسعار تقريبية وأبرز زهورها، وبيانات التواصل.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@500;600&family=IBM+Plex+Sans+Arabic:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#1f1418);--ink:light-dark(#4a2a35,#f6e9ee);--soft:light-dark(#86656f,#cfb3bd);
+--pink:light-dark(#fbe7ee,#33212a);--pink2:light-dark(#f4c9d7,#5a3242);--rose:light-dark(#c9718f,#eba2bb);
+--beige:light-dark(#f6efe7,#2a2023);--sage:light-dark(#9db592,#a9c29e);--line:light-dark(#f1dbe3,#45303a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.85 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"El Messiri",serif;font-weight:600;line-height:1.2;margin:0}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:9;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:18px;min-height:60px}
+.logo{font-family:"El Messiri",serif;font-size:26px;color:var(--rose);text-decoration:none;flex:none}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:8px 0}
+.chips::-webkit-scrollbar{display:none}
+.chips a{flex:none;text-decoration:none;font-size:15px;padding:6px 14px;border-radius:999px;color:var(--soft);transition:background .3s,color .3s}
+.chips a:hover,.chips a.on{background:var(--pink);color:var(--ink)}
+.hero{background:var(--pink);padding:28px 0 50px;position:relative;overflow:hidden}
+.hero .wrap{display:flex;flex-direction:column;align-items:center;gap:26px}
+.frame{width:min(100%,560px,max(300px,calc((100svh - 200px)*.662)));border-radius:28px;overflow:hidden;position:relative;z-index:1;box-shadow:0 30px 60px -30px #c9718f66;border:8px solid #fff}
+.frame img{width:100%;height:auto;aspect-ratio:1284/1939;object-fit:cover}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 30px;border-radius:999px;background:#fff;color:#8a3d58;text-decoration:none;font-weight:500;box-shadow:0 8px 24px -10px #c9718f88;transition:transform .3s,box-shadow .3s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px -10px #c9718faa}
+.btn svg{width:18px;height:18px}
+.petal{position:absolute;fill:var(--pink2);opacity:.7;pointer-events:none}
+.intro{text-align:center;padding:70px 0 30px}
+.intro h2{font-size:clamp(32px,5vw,48px);color:var(--rose)}
+.intro p{max-width:36em;margin:12px auto 0;color:var(--soft)}
+.flower{padding:56px 0}
+.flower:nth-of-type(even){background:var(--beige)}
+.flower .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5vw,64px);align-items:center}
+.flower:nth-of-type(even) .pic{order:2}
+.pic{border-radius:200px 200px 24px 24px;overflow:hidden;aspect-ratio:4/5;background:var(--pink)}
+.flower:nth-of-type(3n) .pic{border-radius:24px 24px 200px 200px}
+.pic img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.pic:hover img{transform:scale(1.06)}
+.latin{direction:ltr;text-align:right;font-style:italic;color:var(--sage);font-size:16px;margin-top:4px}
+.flower h2{font-size:clamp(34px,4.6vw,50px);color:var(--ink)}
+.line{font-family:"El Messiri",serif;font-size:21px;color:var(--rose);margin:14px 0 10px}
+.flower p{margin:0 0 6px;max-width:38em}
+dl{margin:22px 0 0;display:grid;gap:14px}
+dl div{border-inline-start:3px solid var(--pink2);padding-inline-start:16px}
+dt{font-weight:500;color:var(--rose);font-size:15px}
+dd{margin:2px 0 0}
+.gal{background:var(--pink);padding:64px 0}
+.gal h2{font-size:clamp(32px,5vw,48px);color:var(--rose);text-align:center}
+.gal>.wrap>p{text-align:center;color:var(--soft);margin:8px 0 30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:22px}
+.bq{background:var(--bg);border-radius:26px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 18px 40px -28px #c9718f88}
+.bq .ph{aspect-ratio:4/5;overflow:hidden;position:relative;background:var(--pink2)}
+.bq .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.bq:hover .ph img{transform:scale(1.05)}
+.star{position:absolute;bottom:12px;inset-inline-start:12px;inset-inline-end:12px;background:#fffffff0;color:#8a3d58;border-radius:16px;padding:6px 12px;font-size:14.5px;line-height:1.5}
+.star b{font-weight:500}
+.bq .tx{padding:18px 20px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.bq h3{font-size:25px;color:var(--ink)}
+.pr{display:flex;align-items:baseline;gap:6px;color:var(--rose);font-family:"El Messiri",serif;font-size:26px;font-weight:600}
+.pr small{font-family:"IBM Plex Sans Arabic",sans-serif;font-size:14px;font-weight:400;color:var(--soft)}
+.fl{display:flex;flex-wrap:wrap;gap:6px}
+.fl a{font-size:14px;text-decoration:none;padding:3px 12px;border-radius:999px;background:var(--pink);color:var(--ink)}
+.fl a:hover{background:var(--pink2)}
+.bq ul{margin:0;padding-inline-start:18px;font-size:15.5px;color:var(--ink)}
+.bq ul li::marker{color:var(--sage)}
+footer{padding:60px 0 40px;text-align:center}
+footer h2{font-size:40px;color:var(--rose)}
+footer .line{margin:4px 0 26px}
+.contact{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.contact a,.contact span{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;background:var(--pink);text-decoration:none}
+.contact svg{width:18px;height:18px;fill:var(--rose)}
+.note{font-size:14px;color:var(--soft);margin-top:30px}
+.rv{opacity:0;transform:translateY(28px);transition:opacity 1s ease,transform 1s ease}
+.rv.in{opacity:1;transform:none}
+a:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+@media(max-width:760px){.flower .wrap{grid-template-columns:1fr}.flower:nth-of-type(even) .pic{order:0}.pic{aspect-ratio:1/1;border-radius:160px 160px 20px 20px}.flower:nth-of-type(3n) .pic{border-radius:20px 20px 160px 160px}.logo{font-size:22px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.pic img,.grid img,.btn{transition:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="logo" href="#top">أرجوان</a><div class="chips" id="chips"></div></div></nav>
+
+<header class="hero" id="top">
+<svg class="petal" style="width:120px;top:40px;right:6%" viewBox="0 0 100 60" aria-hidden="true"><path d="M2 30C25-5 80-5 98 30 80 65 25 65 2 30z"/></svg>
+<svg class="petal" style="width:80px;bottom:90px;left:7%;transform:rotate(-30deg)" viewBox="0 0 100 60" aria-hidden="true"><path d="M2 30C25-5 80-5 98 30 80 65 25 65 2 30z"/></svg>
+<svg class="petal" style="width:56px;top:46%;left:16%;transform:rotate(50deg)" viewBox="0 0 100 60" aria-hidden="true"><path d="M2 30C25-5 80-5 98 30 80 65 25 65 2 30z"/></svg>
+<div class="wrap">
+<h1 class="frame"><img src="img/hero.jpg" width="1284" height="1939" alt="لا يعشق الورد إلا من يشبهه، داخل محل أرجوان للورد" fetchpriority="high"></h1>
+<a class="btn" href="#bouquets">اكتشف عالم الزهور<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m0 0-6-6m6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>
+</div>
+</header>
+
+<section class="gal" id="bouquets"><div class="wrap">
+<h2 class="rv">باقات أرجوان</h2>
+<p class="rv">من أعمالنا الحقيقية، مع سعر تقريبي لكل باقة وأبرز ما فيها.</p>
+<div class="grid" id="grid"></div>
+<p class="rv" style="text-align:center;color:var(--soft);font-size:14px;margin-top:26px">الأسعار تقديرية بالريال السعودي، وتختلف حسب الموسم والحجم والتغليف. للسعر النهائي تواصل معنا.</p>
+</div></section>
+
+<section class="intro" id="flowers"><div class="wrap rv">
+<h2>زهور أرجوان</h2>
+<p>في كل باقة من باقاتنا زهور لكل منها حكاية: من أين جاءت، وكيف تتفتح، وما الذي يجعلها مختلفة. هذه بطاقات تعريف بالزهور التي تراها في صورنا.</p>
+</div></section>
+
+<main id="list"></main>
+
+
+
+<footer id="contact"><div class="wrap rv">
+<h2>أرجوان للورد</h2>
+<div class="line">ورد وإهداءات في الوجه</div>
+<div class="contact">
+<span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>الوجه</span>
+<a href="tel:0539738154" dir="ltr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>053 973 8154</a>
+<a href="https://www.tiktok.com/@arjwan.wj" target="_blank" rel="noopener" dir="ltr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3c.4 2.4 1.9 4 4 4.2v3.2a7.4 7.4 0 0 1-4-1.3v6.2A5.7 5.7 0 1 1 10.3 9.6v3.3a2.5 2.5 0 1 0 2.5 2.5V3z"/></svg>@arjwan.wj</a>
+</div>
+<p class="note">المعلومات النباتية مأخوذة من مراجع نباتية عامة، ودلالات الزهور أعراف متداولة وليست قواعد ثابتة.</p>
+</div></footer>
+
+<script>
+{
+const F=[
+{id:'rose',n:'الورد الجوري',l:'Rosa',img:'c_rose',alt:'باقة ورد جوري أحمر مغلفة بالتول',
+line:'سيدة الباقات منذ آلاف السنين.',
+p:'الورد جنس يضم أكثر من مئة نوع بري وآلاف الأصناف المهجّنة. بتلاته ملفوفة في طبقات متراصّة تتفتح من الخارج إلى الداخل، وعطره يختلف من صنف لآخر بين الخفيف والعميق.',
+o:'معظم أنواعه البرية أصلها آسيا، وأعداد أقل منها في أوروبا وأمريكا الشمالية وشمال غرب أفريقيا. ومن أشهر أنواعه عندنا ورد الطائف الدمشقي (Rosa damascena) الذي يُقطف في الربيع ليُستخلص منه دهن الورد وماؤه.',
+u:'ما نسميه «أشواك الورد» ليس أشواكاً بالمعنى النباتي، بل زوائد تنمو من قشرة الساق الخارجية، ولهذا تنفصل عنه بسهولة.',
+x:'وُجدت أحافير لأوراق ورد في فلورِسانت بولاية كولورادو يقدّر عمرها بنحو 35 مليون سنة، أي أن الورد أقدم من الإنسان بكثير.',
+m:'الأحمر للحب، والوردي للامتنان والإعجاب، والأبيض للنقاء.'},
+{id:'lily',n:'الليليوم',l:'Lilium',img:'c_lily',alt:'زهور ليليوم بيضاء وبراعم خضراء فوق ورد وردي',
+line:'تتفتح ببطء، وتملأ المكان عطراً.',
+p:'تنمو الليليوم من بصلة حرشفية، وتحمل أزهاراً كبيرة بست بتلات: ثلاث بتلات وثلاث سبلات متشابهة الشكل. البراعم الخضراء الطويلة التي تراها في باقاتنا تتفتح تباعاً على مدى أيام.',
+o:'المناطق المعتدلة من نصف الكرة الشمالي في آسيا وأوروبا وأمريكا الشمالية. والليليوم الشرقي ذو العطر القوي طُوّر من أنواع يابانية الأصل.',
+u:'عطرها من أقوى عطور زهور القطف، ولون حبوب لقاحها البرتقالي يصبغ الأقمشة، لذلك ينزع منسّقو الزهور الأكياس الصفراء من وسطها عند التفتح.',
+x:'الليليوم شديدة السمية للقطط: قليل من حبوب لقاحها أو من ماء مزهريتها قد يسبب لها فشلاً كلوياً، فإن كان في البيت قطة فالأفضل إبعادها عنها.',
+m:'الليليوم الأبيض يرمز للنقاء والبدايات الجديدة.'},
+{id:'sunflower',n:'عبّاد الشمس',l:'Helianthus annuus',img:'c_sun',alt:'باقة عباد شمس مغلفة بورق مزخرف',
+line:'زهرة تحمل ساعة في داخلها.',
+p:'ما يبدو زهرة واحدة هو في الحقيقة رأس يضم مئات الزهيرات الصغيرة: الصفراء على الأطراف تجذب النحل، والقرصية في الوسط هي التي تصير بذوراً.',
+o:'أمريكا الشمالية، وزرعه سكانها الأصليون منذ آلاف السنين قبل أن ينتشر في العالم. واسمه العلمي من اليونانية: «هيليوس» الشمس و«أنثوس» الزهرة.',
+u:'بذوره مرتّبة في حلزونات متقاطعة تتبع أعداد فيبوناتشي، وهو ترتيب يسمح بأكبر عدد من البذور في أصغر مساحة.',
+x:'النبتة الصغيرة تتبع الشمس من الشرق إلى الغرب ثم تعود ليلاً بفضل ساعتها البيولوجية. وعند النضج تثبت متجهة نحو الشرق، فتدفأ مبكراً وتجذب نحلاً أكثر، كما بيّنت دراسة نُشرت في مجلة Science عام 2016.',
+m:'التفاؤل والدفء والوفاء.'},
+{id:'gerbera',n:'الجربيرا',l:'Gerbera',img:'c_gerbera',alt:'زهرة جربيرا فوشيا بين ورود بيضاء',
+line:'دائرة لونٍ صافية وسط الباقة.',
+p:'من الفصيلة النجمية مثل عباد الشمس، ورأسها مركّب من زهيرات شعاعية على الأطراف وأخرى قرصية في الوسط. ألوانها واسعة جداً من الأبيض والأصفر إلى الفوشيا والأحمر.',
+o:'جنوب أفريقيا، ويعرف أحد أنواعها الأصلية (Gerbera jamesonii) باسم «أقحوان باربرتون» نسبة إلى مدينة باربرتون.',
+u:'اسمها تكريم لعالم النبات الألماني تراوغوت غيربر (Traugott Gerber) من القرن الثامن عشر.',
+x:'يستعملها علماء النبات، ومنهم فريق في جامعة هلسنكي، نموذجاً لدراسة كيف تتكوّن الرؤوس الزهرية المركّبة وكيف تتمايز زهيراتها.',
+m:'البهجة والبراءة.'},
+{id:'eustoma',n:'الليسيانثوس',l:'Eustoma grandiflorum',img:'c_eustoma',alt:'زهرة ليسيانثوس وردية مع براعم وورد أبيض',
+line:'رقة الجوري، بلا أشواك.',
+p:'بتلاتها حريرية متموجة تشبه الجوري، لكن ساقها أملس بلا أشواك، وكل ساق يحمل عدة براعم تتفتح واحداً بعد الآخر فتدوم الباقة أطول.',
+o:'المروج والمناطق العشبية في جنوب الولايات المتحدة والمكسيك وشمال أمريكا الجنوبية. وهي من فصيلة الجنطيانا.',
+u:'اسمها العلمي من اليونانية: «إيو» أي حسن، و«ستوما» أي فم، إشارة إلى شكل فتحة الزهرة.',
+x:'شكلها البري جرس بنفسجي بسيط، أما الأصناف المكشكشة والمزدوجة التي نراها اليوم فثمرة عقود من التهجين، وكثير منها طُوّر في اليابان.',
+m:'التقدير والامتنان.'},
+{id:'carnation',n:'القرنفل',l:'Dianthus caryophyllus',img:'c_carnation',alt:'زهور قرنفل وردية بحواف مسننة مع عباد الشمس',
+line:'حواف كأنها قُصّت بمقصّ ناعم.',
+p:'حواف بتلاته مسنّنة ومكشكشة، وهو من أطول زهور القطف عمراً في المزهرية؛ قد يبقى نضراً أسبوعين أو أكثر.',
+o:'حوض البحر الأبيض المتوسط، ويُزرع منذ أكثر من ألفي عام.',
+u:'اسمه العلمي يحمل قصتين: Dianthus من اليونانية بمعنى «زهرة الإله» وأطلقه الفيلسوف ثيوفراستوس، وcaryophyllus لأن رائحته تشبه رائحة القرنفل البهار.',
+x:'عطره القريب من بهار القرنفل يأتي من مركّب الأوجينول، وهو نفسه المركّب الذي يعطي بهار القرنفل رائحته.',
+m:'القرنفل الوردي للامتنان وحب الأم.'},
+{id:'eucalyptus',n:'الأوكالبتوس',l:'Eucalyptus',img:'c_euca',alt:'أغصان أوكالبتوس فضية بين زهور جربيرا وليليوم',
+line:'الخضرة الفضية التي تهدّئ الألوان.',
+p:'أوراقه الفضية المزرقة تعطي الباقة هدوءاً ونَفَساً، ورائحته المنعشة تأتي من زيوت عطرية في غدد صغيرة داخل الورقة.',
+o:'أستراليا، وفيها أكثر من 700 نوع منه، وهو غذاء حيوان الكوالا.',
+u:'اسمه من اليونانية: «إيو» أي حسناً و«كاليبتوس» أي مغطّى، لأن برعمه يحمل غطاءً صغيراً يسقط عند تفتح الزهرة.',
+x:'أوراقه تتغيّر مع العمر: في صغره مستديرة كالعملة المعدنية، وعندما تكبر الشجرة تصير طويلة منجلية الشكل.',
+m:'ليس له معنى تقليدي متعارف عليه، ويُستعمل في التنسيق للانتعاش والصفاء.'},
+{id:'delphinium',n:'الدلفينيوم',l:'Delphinium',img:'c_delph',alt:'سنابل دلفينيوم ليلكية فوق ورد أحمر ووردي',
+line:'سنابل من سماء ليلكية.',
+p:'أزهاره مرصوصة على سنابل طويلة، ولكل زهرة مهماز صغير ممتد إلى الخلف. ويعدّ من القليل من زهور القطف التي تأتي بدرجات زرقاء طبيعية.',
+o:'نصف الكرة الشمالي وجبال أفريقيا الاستوائية، وهو من الفصيلة الحوذانية.',
+u:'اسمه من اليونانية «دِلفيس» أي الدلفين، لأن البرعم قبل تفتحه يشبه شكل الدلفين.',
+x:'جميع أجزاء النبات سامة إذا أُكلت لاحتوائها على قلويدات، لذلك يُبعد عن الأطفال والحيوانات.',
+m:'الخفة والانفتاح على الجديد.'},
+{id:'anthurium',n:'الأنثوريوم',l:'Anthurium andraeanum',img:'c_anth',alt:'نبتة أنثوريوم حمراء في أصيص',
+line:'قلب أحمر لامع يدوم طويلاً.',
+p:'لمعانها يجعلها تبدو كأنها مصنوعة من الشمع، وتعيش في الأصيص طويلاً، وزهورها المقطوفة تدوم في المزهرية أسابيع.',
+o:'الغابات المطيرة في كولومبيا والإكوادور، وهي من الفصيلة القلقاسية.',
+u:'الجزء الأحمر اللامع ليس زهرة، بل ورقة متحوّرة تسمى «الإغريض»، والزهور الحقيقية حبيبات صغيرة جداً على الإصبع الأوسط.',
+x:'اسمها من اليونانية: «أنثوس» زهرة و«أورا» ذيل، أي «زهرة الذيل»، نسبة إلى ذلك الإصبع الأوسط.',
+m:'الضيافة والترحيب.'}
+];
+const N=Object.fromEntries(F.map(f=>[f.id,f.n]));
+const G=[
+{img:'g34',n:'عروس ديسمبر',p:'750 – 950',fl:['rose'],star:'عشرات الورود الجوري الحمراء في قبة واحدة',alt:'باقة ورد أحمر كبيرة مغلفة بالتول مكتوب عليها The December Bride',
+f:['ورد جوري أحمر فقط، مرصوص بشكل دائري','تغليف تول أبيض ناعم','كتابة اسم المناسبة والتاريخ على الباقة']},
+{img:'hero',n:'تنسيق المدخل',p:'600 – 900',fl:['rose','delphinium'],star:'فيها دلفينيوم ليلكي، من الزهور القليلة بلون أزرق طبيعي',alt:'تنسيق ورد طويل على طاولة رخام في مدخل المحل',
+f:['تنسيق طاولة طويل للمناسبات والاستقبال','جوري بدرجات الأحمر والوردي والكريمي','سنابل دلفينيوم تعطي ارتفاعاً وخفة']},
+{img:'g32',n:'ملكة ديسمبر',p:'550 – 700',fl:['lily','eustoma','rose'],star:'فيها ليسيانثوس وردي ناعم مع ليليوم أبيض',alt:'تنسيق في علبة مع ليليوم وورد وليسيانثوس وصندوق هدية',
+f:['علبة مزينة بوشاح مكتوب The Queen of December','مكان لهدية أو مبلغ نقدي (لا يشمله السعر)','كرت أرجوان مع رمز QR']},
+{img:'g30',n:'باقة الفرح الكبيرة',p:'450 – 600',fl:['lily','sunflower','rose','gerbera'],star:'تجمع عبّاد الشمس مع الليليوم في باقة واحدة',alt:'باقة كبيرة ملونة مع شنطة هدايا داخل المحل',
+f:['حجم كبير جداً للمناسبات','ألوان مبهجة بين الأصفر والوردي والأحمر','تأتي مع شنطة هدايا']},
+{img:'g33',n:'باقة الليليوم البيضاء',p:'400 – 500',fl:['lily','gerbera','rose','eucalyptus'],star:'فيها ليليوم أبيض وليليوم وردي معاً',alt:'باقة كبيرة بورق أبيض فيها ليليوم وجربيرا وورد',
+f:['تغليف أبيض واسع وأنيق','عطر الليليوم يملأ المكان','لمسات أوكالبتوس فضية']},
+{img:'g31',n:'باقة الإهداء',p:'350 – 450',fl:['lily','gerbera','rose'],star:'وشاح مكتوب عليه إهداء بخط عربي',alt:'باقة وردية وبيضاء على كرسي أبيض مع وشاح مكتوب',
+f:['ألوان وردية وبيضاء هادئة','تغليف شبكي ناعم','وشاح بعبارة إهداء تختارها']},
+{img:'g28',n:'باقة الكرافت الملونة',p:'280 – 350',fl:['rose','carnation','sunflower','lily','gerbera','eucalyptus'],star:'أكثر باقة فيها تنوع: ست أنواع من الزهور',alt:'باقة ملونة بورق كرافت بني',
+f:['ورق كرافت بني مع شريطة بيضاء','جوري وقرنفل وعبّاد شمس في باقة واحدة','مناسبة للهدايا اليومية']},
+{img:'g29',n:'باقة الكرافت الوردية',p:'260 – 330',fl:['rose','gerbera','lily','eucalyptus'],star:'جربيرا فوشيا تلمع وسط درجات الوردي',alt:'باقة وردية بورق كرافت',
+f:['درجات وردي متناسقة','ليليوم تتفتح خلال أيام','تغليف كرافت مع ختم أرجوان']},
+{img:'c_sun',n:'باقة الشمس',p:'200 – 260',fl:['sunflower','eucalyptus'],star:'عبّاد شمس فقط، باقة تفاؤل خالصة',alt:'باقة عباد شمس بورق مزخرف',
+f:['مناسبة للتخرج والتهنئة','تغليف بورق مزخرف','تعيش في المزهرية أكثر من أسبوع']},
+{img:'c_anth',n:'أصيص الأنثوريوم',p:'150 – 220',fl:['anthurium'],star:'نبتة تعيش شهوراً بدل باقة تذبل',alt:'نبتة أنثوريوم حمراء في أصيص',
+f:['أوراق حمراء لامعة كأنها من شمع','هدية تبقى في البيت أو المكتب','عناية بسيطة وسقاية خفيفة']}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('chips').innerHTML='<a href="#bouquets">الباقات</a>'+F.map(f=>`<a href="#${f.id}">${f.n}</a>`).join('')+'<a href="#contact">تواصل</a>';
+document.getElementById('list').innerHTML=F.map(f=>`<section class="flower" id="${f.id}"><div class="wrap">
+<div class="pic rv"><img src="img/${f.img}.jpg" alt="${esc(f.alt)}" loading="lazy" decoding="async"></div>
+<div class="rv"><h2>${f.n}</h2><div class="latin">${esc(f.l)}</div><div class="line">${f.line}</div><p>${f.p}</p>
+<dl><div><dt>الموطن</dt><dd>${f.o}</dd></div><div><dt>ما يميزها</dt><dd>${f.u}</dd></div><div><dt>معلومة نباتية</dt><dd>${f.x}</dd></div><div><dt>دلالتها</dt><dd>${f.m}</dd></div></dl></div>
+</div></section>`).join('');
+document.getElementById('grid').innerHTML=G.map(g=>`<article class="bq rv"><div class="ph"><img src="img/${g.img}.jpg" alt="${esc(g.alt)}" loading="lazy" decoding="async"><div class="star"><b>المميز فيها:</b> ${g.star}</div></div>
+<div class="tx"><h3>${g.n}</h3><div class="pr">${g.p} ﷼ <small>تقريباً</small></div><div class="fl">${g.fl.map(id=>`<a href="#${id}">${N[id]}</a>`).join('')}</div><ul>${g.f.map(x=>`<li>${x}</li>`).join('')}</ul></div></article>`).join('');
+const els=document.querySelectorAll('.rv');
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});els.forEach(e=>io.observe(e))}else els.forEach(e=>e.classList.add('in'));
+const links=[...document.querySelectorAll('.chips a')];
+const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}}),{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('.flower,#bouquets,#contact').forEach(s=>so.observe(s));
+}
+</script>
+</body>
+</html>
