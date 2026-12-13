@@ -5,3 +5,5 @@
 صفحة واحدة (`index.html`) مع صورها في مجلد `img/`، بدون أي أدوات بناء. افتح `index.html` في المتصفح لتشوف الموقع.
 
 للتواصل مع المحل: 0539738154 · تيك توك [@arjwan.wj](https://www.tiktok.com/@arjwan.wj)
+
+رابط الموقع: https://sshhggwe456-cyber.github.io/arjwan-flowers/
